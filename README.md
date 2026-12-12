@@ -1,7 +1,7 @@
 # Fastlink机场官网地址  
 **高端专线机场 - 节点速度高达2Gbps，Anycast全球加速，解锁多国流媒体**  
 
-**官网地址**： [https://flcn.cc](https://s.y8o.de/fastlink)
+**官网地址**： [https://flcn.cc](https://go.uukk.de/fastlink)
 
 **机场简介**：  
 Fastlink是一家高端专线机场，采用Anycast全球加速技术和IPLC专线，节点速度高达2Gbps，支持秒开4K、流畅8K，峰值期稳定，体验宛如身在海外。全V2ray节点，高速稳定，支持解锁Netflix、Hulu等流媒体，覆盖香港、日本、韩国、台湾、新加坡、美国、俄罗斯、加拿大、德国、澳大利亚、英国、法国、荷兰、印度等多国节点，更多节点持续上线中。  
